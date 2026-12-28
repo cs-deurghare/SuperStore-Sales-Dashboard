@@ -5,13 +5,13 @@ An interactive sales dashboard built in Microsoft Excel to analyze business perf
 
 <br>
 
-## 📸 Dashboard Overview
+## Dashboard Overview
 
 ![Super Store Sales Dashboard](Dashboard%20Image.png)
 
 <br>
 
-## 📊 Key Features & Metrics
+## Key Features & Metrics
 
 - **KPI Cards:** Displays Total Sales, Sales Average, Total Transactions, and Total Quantity Ordered.
 
@@ -31,14 +31,14 @@ An interactive sales dashboard built in Microsoft Excel to analyze business perf
 
 <br>
 
-## 🛠️ Tools & Skills Used
+## Tools & Skills Used
 
 - **Tool:** Microsoft Excel
 - **Techniques:** Pivot Tables, Pivot Charts, Slicers, Custom Formatting, Data Visualization, Layout Design.
 
 <br>
 
-## 📁 How to View the Dashboard
+## How to View the Dashboard
 
 1. Download or clone this repository.
 2. Open `Superstore Data.xlsx` in Microsoft Excel.
