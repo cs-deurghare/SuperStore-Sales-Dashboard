@@ -5,7 +5,13 @@ An interactive sales dashboard built in Microsoft Excel to analyze business perf
 
 <br>
 
-## Dashboard Overview
+## Dashboard Preview Demo
+
+![SuperStore Sales Dashboard Demo](Dashboard%20Recording%20GIF.gif)
+
+---
+
+## Dashboard Overview Image
 
 ![Super Store Sales Dashboard](Dashboard%20Image.png)
 
